@@ -28,6 +28,7 @@ void timer0_init(void) {
 
 void led_init(){
      //4 LED PINS set to output and turned off
+    //RD0-3 are set to output
     TRISD = 0xF0; //Keep other 4 TRIS D pins at 1 for input
     
     PORTDbits.RD0 = 0;
